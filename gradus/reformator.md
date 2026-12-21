@@ -1,0 +1,28 @@
+<p align="center">
+  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 07 of 72
+</p>
+
+<h1 align="center">REFORMATOR</h1>
+
+<p align="center"><em>The Reformer</em></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/reformator.png">
+    <img src="../assets/blooms/reformator.gif" width="384" height="384" alt="REFORMATOR bloom. Particles gather into twelve nested traces around a triangle.">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="../assets/gradus/reformator.png" width="68" height="68" alt="REFORMATOR flower and gradient"><br>
+  <code>#5AE67E</code> → <code>#7EE65A</code><br>
+  Triangle &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/reformator.png">Still frame</a>
+</p>
+
+---
+
+<p align="center">
+  <a href="aegis.md">← AEGIS</a> &nbsp;·&nbsp;
+  <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
+  <a href="phoenix.md">PHOENIX →</a>
+</p>

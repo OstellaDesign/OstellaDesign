@@ -1,0 +1,28 @@
+<p align="center">
+  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 17 of 72
+</p>
+
+<h1 align="center">VIRIDITAS</h1>
+
+<p align="center"><em>The Verdant</em></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/viriditas.png">
+    <img src="../assets/blooms/viriditas.gif" width="384" height="384" alt="VIRIDITAS bloom. Particles gather into twelve nested traces around a hexagon.">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="../assets/gradus/viriditas.png" width="68" height="68" alt="VIRIDITAS flower and gradient"><br>
+  <code>#5AE67E</code> → <code>#E6C25A</code><br>
+  Hexagon &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/viriditas.png">Still frame</a>
+</p>
+
+---
+
+<p align="center">
+  <a href="curator.md">← CURATOR</a> &nbsp;·&nbsp;
+  <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
+  <a href="calcinator.md">CALCINATOR →</a>
+</p>
