@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/catalysis.png">
-    <img src="../assets/blooms/catalysis.gif" width="384" height="384" alt="CATALYSIS bloom. Particles gather into twelve nested traces around a hexagon.">
+    <img src="../assets/blooms/catalysis.gif" width="384" alt="CATALYSIS bloom. Particles gather into twelve nested traces around a hexagon.">
   </picture>
 </p>
 

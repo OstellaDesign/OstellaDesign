@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/judex.png">
-    <img src="../assets/blooms/judex.gif" width="384" height="384" alt="JUDEX bloom. Particles gather into twelve nested traces around a square.">
+    <img src="../assets/blooms/judex.gif" width="384" alt="JUDEX bloom. Particles gather into twelve nested traces around a square.">
   </picture>
 </p>
 

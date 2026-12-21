@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/scoria.png">
-    <img src="../assets/blooms/scoria.gif" width="384" height="384" alt="SCORIA bloom. Particles gather into twelve nested traces around a five-pointed star.">
+    <img src="../assets/blooms/scoria.gif" width="384" alt="SCORIA bloom. Particles gather into twelve nested traces around a five-pointed star.">
   </picture>
 </p>
 

@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/phosphor.png">
-    <img src="../assets/blooms/phosphor.gif" width="384" height="384" alt="PHOSPHOR bloom. Particles gather into twelve nested traces around a triangle.">
+    <img src="../assets/blooms/phosphor.gif" width="384" alt="PHOSPHOR bloom. Particles gather into twelve nested traces around a triangle.">
   </picture>
 </p>
 

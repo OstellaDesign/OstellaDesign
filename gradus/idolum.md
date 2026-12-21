@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/idolum.png">
-    <img src="../assets/blooms/idolum.gif" width="384" height="384" alt="IDOLUM bloom. Particles gather into twelve nested traces around a heptagon.">
+    <img src="../assets/blooms/idolum.gif" width="384" alt="IDOLUM bloom. Particles gather into twelve nested traces around a heptagon.">
   </picture>
 </p>
 

@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/entropia.png">
-    <img src="../assets/blooms/entropia.gif" width="384" height="384" alt="ENTROPIA bloom. Particles gather into twelve nested traces around a square.">
+    <img src="../assets/blooms/entropia.gif" width="384" alt="ENTROPIA bloom. Particles gather into twelve nested traces around a square.">
   </picture>
 </p>
 

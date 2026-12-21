@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/novator.png">
-    <img src="../assets/blooms/novator.gif" width="384" height="384" alt="NOVATOR bloom. Particles gather into twelve nested traces around a heptagon.">
+    <img src="../assets/blooms/novator.gif" width="384" alt="NOVATOR bloom. Particles gather into twelve nested traces around a heptagon.">
   </picture>
 </p>
 

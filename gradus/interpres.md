@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/interpres.png">
-    <img src="../assets/blooms/interpres.gif" width="384" height="384" alt="INTERPRES bloom. Particles gather into twelve nested traces around a pentagon.">
+    <img src="../assets/blooms/interpres.gif" width="384" alt="INTERPRES bloom. Particles gather into twelve nested traces around a pentagon.">
   </picture>
 </p>
 

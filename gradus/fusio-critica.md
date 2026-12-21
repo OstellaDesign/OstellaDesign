@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/fusio-critica.png">
-    <img src="../assets/blooms/fusio-critica.gif" width="384" height="384" alt="FUSIO CRITICA bloom. Particles gather into twelve nested traces around a hexagon.">
+    <img src="../assets/blooms/fusio-critica.gif" width="384" alt="FUSIO CRITICA bloom. Particles gather into twelve nested traces around a hexagon.">
   </picture>
 </p>
 

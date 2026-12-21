@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/excrescentia.png">
-    <img src="../assets/blooms/excrescentia.gif" width="384" height="384" alt="EXCRESCENTIA bloom. Particles gather into twelve nested traces around a triangle.">
+    <img src="../assets/blooms/excrescentia.gif" width="384" alt="EXCRESCENTIA bloom. Particles gather into twelve nested traces around a triangle.">
   </picture>
 </p>
 

@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/nihil.png">
-    <img src="../assets/blooms/nihil.gif" width="384" height="384" alt="NIHIL bloom. Particles gather into twelve nested traces around a five-pointed star.">
+    <img src="../assets/blooms/nihil.gif" width="384" alt="NIHIL bloom. Particles gather into twelve nested traces around a five-pointed star.">
   </picture>
 </p>
 

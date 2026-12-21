@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/regnator.png">
-    <img src="../assets/blooms/regnator.gif" width="384" height="384" alt="REGNATOR bloom. Particles gather into twelve nested traces around a heptagon.">
+    <img src="../assets/blooms/regnator.gif" width="384" alt="REGNATOR bloom. Particles gather into twelve nested traces around a heptagon.">
   </picture>
 </p>
 

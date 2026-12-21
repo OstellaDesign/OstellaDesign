@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/deletor.png">
-    <img src="../assets/blooms/deletor.gif" width="384" height="384" alt="DELETOR bloom. Particles gather into twelve nested traces around a heptagon.">
+    <img src="../assets/blooms/deletor.gif" width="384" alt="DELETOR bloom. Particles gather into twelve nested traces around a heptagon.">
   </picture>
 </p>
 

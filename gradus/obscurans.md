@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/obscurans.png">
-    <img src="../assets/blooms/obscurans.gif" width="384" height="384" alt="OBSCURANS bloom. Particles gather into twelve nested traces around a square.">
+    <img src="../assets/blooms/obscurans.gif" width="384" alt="OBSCURANS bloom. Particles gather into twelve nested traces around a square.">
   </picture>
 </p>
 

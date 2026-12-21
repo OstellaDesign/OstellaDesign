@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/motor-primus.png">
-    <img src="../assets/blooms/motor-primus.gif" width="384" height="384" alt="MOTOR PRIMUS bloom. Particles gather into twelve nested traces around a seven-pointed star.">
+    <img src="../assets/blooms/motor-primus.gif" width="384" alt="MOTOR PRIMUS bloom. Particles gather into twelve nested traces around a seven-pointed star.">
   </picture>
 </p>
 

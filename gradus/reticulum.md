@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OstellaDesign/OstellaDesign/main/assets/blooms/reticulum.png">
-    <img src="../assets/blooms/reticulum.gif" width="384" height="384" alt="RETICULUM bloom. Particles gather into twelve nested traces around a triangle.">
+    <img src="../assets/blooms/reticulum.gif" width="384" alt="RETICULUM bloom. Particles gather into twelve nested traces around a triangle.">
   </picture>
 </p>
 
