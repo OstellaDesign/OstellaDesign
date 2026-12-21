@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 36 of 72
+  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 34 of 62
 </p>
 
 <h1 align="center">DELETOR</h1>
@@ -19,12 +19,12 @@
   Heptagon &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/deletor.png">Still frame</a>
 </p>
 
-<p align="center">Same gradient &nbsp;·&nbsp; <a href="plumbum.md">PLUMBUM</a></p>
+<p align="center"><sub>Archived blooms &nbsp;·&nbsp; <a href="plumbum.md">PLUMBUM</a></sub></p>
 
 ---
 
 <p align="center">
   <a href="corrosio.md">← CORROSIO</a> &nbsp;·&nbsp;
   <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
-  <a href="effluxio.md">EFFLUXIO →</a>
+  <a href="victima.md">VICTIMA →</a>
 </p>

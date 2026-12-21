@@ -1,10 +1,8 @@
-<p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 38 of 72
-</p>
+<p align="center"><a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; Archived bloom</p>
 
 <h1 align="center">FUSIO CRITICA</h1>
 
-<p align="center"><em>Color pair shared with COMBUSTUS</em></p>
+<p align="center">An earlier bloom for <a href="combustus.md">COMBUSTUS · The Burned</a></p>
 
 <p align="center">
   <picture>
@@ -19,12 +17,4 @@
   Hexagon &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/fusio-critica.png">Still frame</a>
 </p>
 
-<p align="center">Same gradient &nbsp;·&nbsp; <a href="combustus.md">COMBUSTUS</a></p>
-
----
-
-<p align="center">
-  <a href="effluxio.md">← EFFLUXIO</a> &nbsp;·&nbsp;
-  <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
-  <a href="victima.md">VICTIMA →</a>
-</p>
+<p align="center"><a href="combustus.md">Return to COMBUSTUS</a></p>

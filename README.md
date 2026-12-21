@@ -1,27 +1,87 @@
 # Ostella Design
 
-I’m Nicholas, a graphic designer who builds software in my spare time. These open-source Windows previews are hobby projects I vibe-coded with AI assistance. I make tools for my own workflow and experiments in generative art and mathematics.
+I’m Nicholas, a graphic designer. I started vibe coding Windows tools for my own design work with AI assistance. That hobby grew into experiments with type, color, generative art, and mathematics. I share the source here.
 
 [Design and software portfolio](https://ostella.design)
 
 ## ARMISTICE
 
-ARMISTICE is my ongoing project spanning software, visual design, and mathematical research. I build native Windows apps in C++ under FERRUM and in Rust under FERRUGO. Some help me compare typefaces, extract colors, and inspect files. Others let me explore how a set of rules grows into a pattern. They share a visual identity system called Gradus Alchymiae.
+ARMISTICE brings these projects together. I call the C++ studios **FERRUM** and the Rust studios **FERRUGO**.
 
 ## Gradus identities
 
-Gradus Alchymiae is the identity system I use across ARMISTICE. Each Latin name describes a reusable role and has its own flower mark and two-color gradient. The mark and colors carry that role across the apps that use it. Open a flower or its Latin name to watch it bloom.
+Each Gradus identity has a Latin name, a flower, and a two-color gradient. These nine apps use nine of the 62 identities in Gradus Alchymiae. Open a flower or its Latin name to watch it bloom.
 
-| Mark | Identity | Windows app |
-| :---: | --- | --- |
-| [<img src="assets/gradus/prisma.png" width="72" height="72" alt="PRISMA flower mark and gradient">](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/prisma.md) | **[PRISMA](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/prisma.md)** · The Prism<br>`#D8DDE6` → `#5A7EE6` | **[Prism](https://github.com/OstellaDesign/prism)**<br>Extract reusable color palettes from reference images. |
-| [<img src="assets/gradus/interpres.png" width="72" height="72" alt="INTERPRES flower mark and gradient">](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/interpres.md) | **[INTERPRES](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/interpres.md)** · The Interpreter<br>`#5A7EE6` → `#E65A7E` | **[Vitreous](https://github.com/OstellaDesign/vitreous)**<br>Inspect and compare images, documents, and 3D models. |
-| [<img src="assets/gradus/custos.png" width="72" height="72" alt="CUSTOS flower mark and gradient">](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/custos.md) | **[CUSTOS](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/custos.md)** · The Steward<br>`#5AE67E` → `#E67E5A` | **[Panopticon](https://github.com/OstellaDesign/panopticon)**<br>See system load, active processes, and available headroom. |
-| [<img src="assets/gradus/reticulum.png" width="72" height="72" alt="RETICULUM flower mark and gradient">](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/reticulum.md) | **[RETICULUM](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/reticulum.md)** · The Web<br>`#5AE67E` → `#7E5AE6` | **[Aranea Weaver](https://github.com/OstellaDesign/aranea-weaver)**<br>Weave a text seed into an animated spider-web drawing. |
-| [<img src="assets/gradus/alchymista.png" width="72" height="72" alt="ALCHYMISTA flower mark and gradient">](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/alchymista.md) | **[ALCHYMISTA](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/alchymista.md)** · The Alchemist<br>`#7EE65A` → `#7E5AE6` | **[Flower Alchemist](https://github.com/OstellaDesign/flower-alchemist)**<br>Grow a generative flower from a word seed. |
-| [<img src="assets/gradus/solutor.png" width="72" height="72" alt="SOLUTOR flower mark and gradient">](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/solutor.md) | **[SOLUTOR](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/solutor.md)** · The Solver<br>`#7E5AE6` → `#5A7EE6` | **[Pleroma](https://github.com/OstellaDesign/pleroma)**<br>Explore 27 fractal types and export the resolved image. |
-| [<img src="assets/gradus/phoenix.png" width="72" height="72" alt="PHOENIX flower mark and gradient">](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/phoenix.md) | **[PHOENIX](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/phoenix.md)** · The Phoenix<br>`#5AE67E` → `#E65A7E` | **[Genesis](https://github.com/OstellaDesign/genesis)**<br>Watch patterns grow from simple rules, one step at a time. |
-| [<img src="assets/gradus/architectus.png" width="72" height="72" alt="ARCHITECTUS flower mark and gradient">](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/architectus.md) | **[ARCHITECTUS](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/architectus.md)** · The Architect<br>`#7E5AE6` → `#E67E5A` | **[Numinosum](https://github.com/OstellaDesign/numinosum)**<br>Trace the paths of dynamical systems in 3D. |
-| [<img src="assets/gradus/illuminator.png" width="72" height="72" alt="ILLUMINATOR flower mark and gradient">](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/illuminator.md) | **[ILLUMINATOR](https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/illuminator.md)** · The Illuminator<br>`#5A7EE6` → `#E6C25A` | **[Lamina](https://github.com/OstellaDesign/lamina)**<br>Slide between typefaces, inspect glyphs, and export specimens you can reopen. |
+<p>
+  <a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/prisma.md"><img src="assets/gradus/prisma.png" width="72" height="72" align="left" alt="PRISMA flower and gradient"></a>
+  <b><a href="https://github.com/OstellaDesign/prism">Prism</a></b><br>
+  Extract color palettes from images.<br>
+  <sub><b><a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/prisma.md">PRISMA</a></b> · The&nbsp;Prism</sub>
+</p>
+<br clear="left">
 
-[Browse the full Gradus atlas](atlas.md)
+<p>
+  <a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/interpres.md"><img src="assets/gradus/interpres.png" width="72" height="72" align="left" alt="INTERPRES flower and gradient"></a>
+  <b><a href="https://github.com/OstellaDesign/vitreous">Vitreous</a></b><br>
+  Compare images, documents, and 3D models.<br>
+  <sub><b><a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/interpres.md">INTERPRES</a></b> · The&nbsp;Interpreter</sub>
+</p>
+<br clear="left">
+
+<p>
+  <a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/custos.md"><img src="assets/gradus/custos.png" width="72" height="72" align="left" alt="CUSTOS flower and gradient"></a>
+  <b><a href="https://github.com/OstellaDesign/panopticon">Panopticon</a></b><br>
+  Check CPU, memory, storage, and network activity.<br>
+  <sub><b><a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/custos.md">CUSTOS</a></b> · The&nbsp;Steward</sub>
+</p>
+<br clear="left">
+
+<p>
+  <a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/reticulum.md"><img src="assets/gradus/reticulum.png" width="72" height="72" align="left" alt="RETICULUM flower and gradient"></a>
+  <b><a href="https://github.com/OstellaDesign/aranea-weaver">Aranea Weaver</a></b><br>
+  Weave an animated web from a word.<br>
+  <sub><b><a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/reticulum.md">RETICULUM</a></b> · The&nbsp;Web</sub>
+</p>
+<br clear="left">
+
+<p>
+  <a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/alchymista.md"><img src="assets/gradus/alchymista.png" width="72" height="72" align="left" alt="ALCHYMISTA flower and gradient"></a>
+  <b><a href="https://github.com/OstellaDesign/flower-alchemist">Flower Alchemist</a></b><br>
+  Grow a botanical illustration from a word.<br>
+  <sub><b><a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/alchymista.md">ALCHYMISTA</a></b> · The&nbsp;Alchemist</sub>
+</p>
+<br clear="left">
+
+<p>
+  <a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/solutor.md"><img src="assets/gradus/solutor.png" width="72" height="72" align="left" alt="SOLUTOR flower and gradient"></a>
+  <b><a href="https://github.com/OstellaDesign/pleroma">Pleroma</a></b><br>
+  Explore 27 fractal types and export the resolved image.<br>
+  <sub><b><a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/solutor.md">SOLUTOR</a></b> · The&nbsp;Solver</sub>
+</p>
+<br clear="left">
+
+<p>
+  <a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/phoenix.md"><img src="assets/gradus/phoenix.png" width="72" height="72" align="left" alt="PHOENIX flower and gradient"></a>
+  <b><a href="https://github.com/OstellaDesign/genesis">Genesis</a></b><br>
+  Watch patterns grow from simple rules, one step at a time.<br>
+  <sub><b><a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/phoenix.md">PHOENIX</a></b> · The&nbsp;Phoenix</sub>
+</p>
+<br clear="left">
+
+<p>
+  <a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/numinosum.md"><img src="assets/gradus/numinosum.png" width="72" height="72" align="left" alt="NUMINOSUM flower and gradient"></a>
+  <b><a href="https://github.com/OstellaDesign/numinosum">Numinosum</a></b><br>
+  Trace the paths of dynamical systems in 3D.<br>
+  <sub><b><a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/numinosum.md">NUMINOSUM</a></b> · The&nbsp;Numinous</sub>
+</p>
+<br clear="left">
+
+<p>
+  <a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/illuminator.md"><img src="assets/gradus/illuminator.png" width="72" height="72" align="left" alt="ILLUMINATOR flower and gradient"></a>
+  <b><a href="https://github.com/OstellaDesign/lamina">Lamina</a></b><br>
+  Compare fonts and export specimens you can reopen.<br>
+  <sub><b><a href="https://github.com/OstellaDesign/OstellaDesign/blob/main/gradus/illuminator.md">ILLUMINATOR</a></b> · The&nbsp;Illuminator</sub>
+</p>
+<br clear="left">
+
+[Explore all 62 Gradus identities and their gradients](atlas.md)

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 45 of 72
+  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 36 of 62
 </p>
 
 <h1 align="center">OBSCURANS</h1>
@@ -22,7 +22,7 @@
 ---
 
 <p align="center">
-  <a href="angor.md">← ANGOR</a> &nbsp;·&nbsp;
+  <a href="victima.md">← VICTIMA</a> &nbsp;·&nbsp;
   <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
-  <a href="dementia.md">DEMENTIA →</a>
+  <a href="cuprum.md">CUPRUM →</a>
 </p>

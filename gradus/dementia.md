@@ -1,10 +1,8 @@
-<p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 46 of 72
-</p>
+<p align="center"><a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; Archived bloom</p>
 
 <h1 align="center">DEMENTIA</h1>
 
-<p align="center"><em>Color pair shared with NIHIL</em></p>
+<p align="center">An earlier bloom for <a href="nihil.md">NIHIL · The Void</a></p>
 
 <p align="center">
   <picture>
@@ -19,12 +17,4 @@
   Triangle &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/dementia.png">Still frame</a>
 </p>
 
-<p align="center">Same gradient &nbsp;·&nbsp; <a href="nihil.md">NIHIL</a> &nbsp;·&nbsp; <a href="disruptio.md">DISRUPTIO</a></p>
-
----
-
-<p align="center">
-  <a href="obscurans.md">← OBSCURANS</a> &nbsp;·&nbsp;
-  <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
-  <a href="cuprum.md">CUPRUM →</a>
-</p>
+<p align="center"><a href="nihil.md">Return to NIHIL</a></p>

@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#nuntius">Nuntius</a> &nbsp; / &nbsp; 56 of 72
+  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#nuntius">Nuntius</a> &nbsp; / &nbsp; 46 of 62
 </p>
 
 <h1 align="center">NUMINOSUM</h1>
 
-<p align="center"><em>The Numinous</em></p>
+<p align="center"><em>The Numinous</em> &nbsp;·&nbsp; <a href="https://github.com/OstellaDesign/numinosum">Numinosum</a></p>
 
 <p align="center">
   <picture>

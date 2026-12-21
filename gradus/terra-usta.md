@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 27 of 72
+  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 27 of 62
 </p>
 
 <h1 align="center">TERRA USTA</h1>
@@ -19,7 +19,7 @@
   Seven-pointed star &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/terra-usta.png">Still frame</a>
 </p>
 
-<p align="center">Same gradient &nbsp;·&nbsp; <a href="calx.md">CALX</a></p>
+<p align="center"><sub>Archived blooms &nbsp;·&nbsp; <a href="calx.md">CALX</a></sub></p>
 
 ---
 

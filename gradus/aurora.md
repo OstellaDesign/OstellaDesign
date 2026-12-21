@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#nuntius">Nuntius</a> &nbsp; / &nbsp; 54 of 72
+  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#nuntius">Nuntius</a> &nbsp; / &nbsp; 44 of 62
 </p>
 
 <h1 align="center">AURORA</h1>

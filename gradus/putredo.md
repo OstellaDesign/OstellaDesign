@@ -1,10 +1,8 @@
-<p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 40 of 72
-</p>
+<p align="center"><a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; Archived bloom</p>
 
 <h1 align="center">PUTREDO</h1>
 
-<p align="center"><em>Color pair shared with FERITAS</em></p>
+<p align="center">An earlier bloom for <a href="feritas.md">FERITAS · The Savage</a></p>
 
 <p align="center">
   <picture>
@@ -19,12 +17,4 @@
   Hexagon &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/putredo.png">Still frame</a>
 </p>
 
-<p align="center">Same gradient &nbsp;·&nbsp; <a href="feritas.md">FERITAS</a></p>
-
----
-
-<p align="center">
-  <a href="victima.md">← VICTIMA</a> &nbsp;·&nbsp;
-  <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
-  <a href="calx.md">CALX →</a>
-</p>
+<p align="center"><a href="feritas.md">Return to FERITAS</a></p>

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 32 of 72
+  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 31 of 62
 </p>
 
 <h1 align="center">EXCRESCENTIA</h1>
@@ -19,12 +19,12 @@
   Triangle &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/excrescentia.png">Still frame</a>
 </p>
 
-<p align="center">Same gradient &nbsp;·&nbsp; <a href="angor.md">ANGOR</a></p>
+<p align="center"><sub>Archived blooms &nbsp;·&nbsp; <a href="angor.md">ANGOR</a></sub></p>
 
 ---
 
 <p align="center">
-  <a href="parasitus.md">← PARASITUS</a> &nbsp;·&nbsp;
+  <a href="combustus.md">← COMBUSTUS</a> &nbsp;·&nbsp;
   <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
   <a href="feritas.md">FERITAS →</a>
 </p>

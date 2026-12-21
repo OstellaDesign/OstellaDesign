@@ -1,10 +1,8 @@
-<p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 42 of 72
-</p>
+<p align="center"><a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; Archived bloom</p>
 
 <h1 align="center">PLUMBUM</h1>
 
-<p align="center"><em>Color pair shared with DELETOR</em></p>
+<p align="center">An earlier bloom for <a href="deletor.md">DELETOR · The Eraser</a></p>
 
 <p align="center">
   <picture>
@@ -19,12 +17,4 @@
   Hexagon &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/plumbum.png">Still frame</a>
 </p>
 
-<p align="center">Same gradient &nbsp;·&nbsp; <a href="deletor.md">DELETOR</a></p>
-
----
-
-<p align="center">
-  <a href="calx.md">← CALX</a> &nbsp;·&nbsp;
-  <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
-  <a href="scoria.md">SCORIA →</a>
-</p>
+<p align="center"><a href="deletor.md">Return to DELETOR</a></p>

@@ -1,10 +1,8 @@
-<p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 31 of 72
-</p>
+<p align="center"><a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; Archived bloom</p>
 
 <h1 align="center">PARASITUS</h1>
 
-<p align="center"><em>Color pair shared with VASTATOR</em></p>
+<p align="center">An earlier bloom for <a href="vastator.md">VASTATOR · The Saboteur</a></p>
 
 <p align="center">
   <picture>
@@ -19,12 +17,4 @@
   Triangle &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/parasitus.png">Still frame</a>
 </p>
 
-<p align="center">Same gradient &nbsp;·&nbsp; <a href="vastator.md">VASTATOR</a> &nbsp;·&nbsp; <a href="effluxio.md">EFFLUXIO</a></p>
-
----
-
-<p align="center">
-  <a href="combustus.md">← COMBUSTUS</a> &nbsp;·&nbsp;
-  <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
-  <a href="excrescentia.md">EXCRESCENTIA →</a>
-</p>
+<p align="center"><a href="vastator.md">Return to VASTATOR</a></p>

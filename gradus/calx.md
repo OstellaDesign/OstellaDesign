@@ -1,10 +1,8 @@
-<p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 41 of 72
-</p>
+<p align="center"><a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; Archived bloom</p>
 
 <h1 align="center">CALX</h1>
 
-<p align="center"><em>Color pair shared with TERRA USTA</em></p>
+<p align="center">An earlier bloom for <a href="terra-usta.md">TERRA USTA · Scorched Earth</a></p>
 
 <p align="center">
   <picture>
@@ -19,12 +17,4 @@
   Hexagon &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/calx.png">Still frame</a>
 </p>
 
-<p align="center">Same gradient &nbsp;·&nbsp; <a href="terra-usta.md">TERRA USTA</a></p>
-
----
-
-<p align="center">
-  <a href="putredo.md">← PUTREDO</a> &nbsp;·&nbsp;
-  <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
-  <a href="plumbum.md">PLUMBUM →</a>
-</p>
+<p align="center"><a href="terra-usta.md">Return to TERRA USTA</a></p>

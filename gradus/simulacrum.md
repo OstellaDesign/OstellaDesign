@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 24 of 72
+  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 24 of 62
 </p>
 
 <h1 align="center">SIMULACRUM</h1>
@@ -19,7 +19,7 @@
   Seven-pointed star &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/simulacrum.png">Still frame</a>
 </p>
 
-<p align="center">Same gradient &nbsp;·&nbsp; <a href="scoria.md">SCORIA</a></p>
+<p align="center"><sub>Archived blooms &nbsp;·&nbsp; <a href="scoria.md">SCORIA</a></sub></p>
 
 ---
 

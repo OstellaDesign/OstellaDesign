@@ -1,16 +1,16 @@
 # Gradus Alchymiae
 
-The 72 identities of ARMISTICE, arranged by the primary color into Titanis, Nuntius, and Olympus. Each row pairs the native flower mark with its original two-color gradient.
+The 62 identities of ARMISTICE, arranged by the primary color into Titanis, Nuntius, and Olympus. Each row pairs the native flower mark with its original two-color gradient.
 
 [Published apps](README.md#gradus-identities) · [Titanis](#titanis) · [Nuntius](#nuntius) · [Olympus](#olympus)
 
-The strip runs from the first hex color to the second. Native marks use contrast adjustments so dark identities remain visible. Identities that share a gradient still have distinct marks.
+The strip runs from the first hex color to the second. Native marks use contrast adjustments so dark identities remain visible. Each identity has its own gradient.
 
 Open a flower or its name to watch the intro bloom. Each animation comes from the ARMISTICE launcher and pauses on the finished mark before it repeats.
 
 ## Titanis
 
-Identities based on the six elemental colors. 47 identities.
+Identities based on the six elemental colors. 37 identities.
 
 | Mark | Identity | Gradient |
 | :---: | --- | --- |
@@ -44,22 +44,12 @@ Identities based on the six elemental colors. 47 identities.
 | [<img src="assets/gradus/nihil.png" width="80" height="80" alt="NIHIL flower mark and gradient">](gradus/nihil.md) | **[NIHIL](gradus/nihil.md)**<br>The Void | `#5A7EE6` → `#16161D` |
 | [<img src="assets/gradus/vastator.png" width="80" height="80" alt="VASTATOR flower mark and gradient">](gradus/vastator.md) | **[VASTATOR](gradus/vastator.md)**<br>The Saboteur | `#7EE65A` → `#16161D` |
 | [<img src="assets/gradus/combustus.png" width="80" height="80" alt="COMBUSTUS flower mark and gradient">](gradus/combustus.md) | **[COMBUSTUS](gradus/combustus.md)**<br>The Burned | `#E67E5A` → `#110C11` |
-| [<img src="assets/gradus/parasitus.png" width="80" height="80" alt="PARASITUS flower mark and gradient">](gradus/parasitus.md) | **[PARASITUS](gradus/parasitus.md)**<br>Color pair shared with VASTATOR | `#7EE65A` → `#16161D` |
 | [<img src="assets/gradus/excrescentia.png" width="80" height="80" alt="EXCRESCENTIA flower mark and gradient">](gradus/excrescentia.md) | **[EXCRESCENTIA](gradus/excrescentia.md)**<br>The Tumor | `#E65A7E` → `#110C11` |
 | [<img src="assets/gradus/feritas.png" width="80" height="80" alt="FERITAS flower mark and gradient">](gradus/feritas.md) | **[FERITAS](gradus/feritas.md)**<br>The Savage | `#5AE67E` → `#050404` |
-| [<img src="assets/gradus/disruptio.png" width="80" height="80" alt="DISRUPTIO flower mark and gradient">](gradus/disruptio.md) | **[DISRUPTIO](gradus/disruptio.md)**<br>Color pair shared with NIHIL | `#5A7EE6` → `#16161D` |
 | [<img src="assets/gradus/corrosio.png" width="80" height="80" alt="CORROSIO flower mark and gradient">](gradus/corrosio.md) | **[CORROSIO](gradus/corrosio.md)**<br>The Corrosive | `#E65A7E` → `#16161D` |
 | [<img src="assets/gradus/deletor.png" width="80" height="80" alt="DELETOR flower mark and gradient">](gradus/deletor.md) | **[DELETOR](gradus/deletor.md)**<br>The Eraser | `#7EE65A` → `#050404` |
-| [<img src="assets/gradus/effluxio.png" width="80" height="80" alt="EFFLUXIO flower mark and gradient">](gradus/effluxio.md) | **[EFFLUXIO](gradus/effluxio.md)**<br>Color pair shared with VASTATOR | `#7EE65A` → `#16161D` |
-| [<img src="assets/gradus/fusio-critica.png" width="80" height="80" alt="FUSIO CRITICA flower mark and gradient">](gradus/fusio-critica.md) | **[FUSIO CRITICA](gradus/fusio-critica.md)**<br>Color pair shared with COMBUSTUS | `#E67E5A` → `#110C11` |
 | [<img src="assets/gradus/victima.png" width="80" height="80" alt="VICTIMA flower mark and gradient">](gradus/victima.md) | **[VICTIMA](gradus/victima.md)**<br>The Martyr | `#E65A7E` → `#050404` |
-| [<img src="assets/gradus/putredo.png" width="80" height="80" alt="PUTREDO flower mark and gradient">](gradus/putredo.md) | **[PUTREDO](gradus/putredo.md)**<br>Color pair shared with FERITAS | `#5AE67E` → `#050404` |
-| [<img src="assets/gradus/calx.png" width="80" height="80" alt="CALX flower mark and gradient">](gradus/calx.md) | **[CALX](gradus/calx.md)**<br>Color pair shared with TERRA USTA | `#7EE65A` → `#110C11` |
-| [<img src="assets/gradus/plumbum.png" width="80" height="80" alt="PLUMBUM flower mark and gradient">](gradus/plumbum.md) | **[PLUMBUM](gradus/plumbum.md)**<br>Color pair shared with DELETOR | `#7EE65A` → `#050404` |
-| [<img src="assets/gradus/scoria.png" width="80" height="80" alt="SCORIA flower mark and gradient">](gradus/scoria.md) | **[SCORIA](gradus/scoria.md)**<br>Color pair shared with SIMULACRUM | `#E67E5A` → `#16161D` |
-| [<img src="assets/gradus/angor.png" width="80" height="80" alt="ANGOR flower mark and gradient">](gradus/angor.md) | **[ANGOR](gradus/angor.md)**<br>Color pair shared with EXCRESCENTIA | `#E65A7E` → `#110C11` |
 | [<img src="assets/gradus/obscurans.png" width="80" height="80" alt="OBSCURANS flower mark and gradient">](gradus/obscurans.md) | **[OBSCURANS](gradus/obscurans.md)**<br>The Obscurer | `#5A7EE6` → `#110C11` |
-| [<img src="assets/gradus/dementia.png" width="80" height="80" alt="DEMENTIA flower mark and gradient">](gradus/dementia.md) | **[DEMENTIA](gradus/dementia.md)**<br>Color pair shared with NIHIL | `#5A7EE6` → `#16161D` |
 | [<img src="assets/gradus/cuprum.png" width="80" height="80" alt="CUPRUM flower mark and gradient">](gradus/cuprum.md) | **[CUPRUM](gradus/cuprum.md)**<br>The Patina | `#E67E5A` → `#5AE67E` |
 
 ## Nuntius

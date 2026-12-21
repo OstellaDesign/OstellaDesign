@@ -1,10 +1,8 @@
-<p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 44 of 72
-</p>
+<p align="center"><a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; Archived bloom</p>
 
 <h1 align="center">ANGOR</h1>
 
-<p align="center"><em>Color pair shared with EXCRESCENTIA</em></p>
+<p align="center">An earlier bloom for <a href="excrescentia.md">EXCRESCENTIA · The Tumor</a></p>
 
 <p align="center">
   <picture>
@@ -19,12 +17,4 @@
   Hexagon &nbsp;·&nbsp; 980 particles &nbsp;·&nbsp; <a href="../assets/blooms/angor.png">Still frame</a>
 </p>
 
-<p align="center">Same gradient &nbsp;·&nbsp; <a href="excrescentia.md">EXCRESCENTIA</a></p>
-
----
-
-<p align="center">
-  <a href="scoria.md">← SCORIA</a> &nbsp;·&nbsp;
-  <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
-  <a href="obscurans.md">OBSCURANS →</a>
-</p>
+<p align="center"><a href="excrescentia.md">Return to EXCRESCENTIA</a></p>

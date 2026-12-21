@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#olympus">Olympus</a> &nbsp; / &nbsp; 63 of 72
+  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#olympus">Olympus</a> &nbsp; / &nbsp; 53 of 62
 </p>
 
 <h1 align="center">REGNATOR</h1>

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 39 of 72
+  <a href="../atlas.md">Gradus Alchymiae</a> &nbsp; / &nbsp; <a href="../atlas.md#titanis">Titanis</a> &nbsp; / &nbsp; 35 of 62
 </p>
 
 <h1 align="center">VICTIMA</h1>
@@ -22,7 +22,7 @@
 ---
 
 <p align="center">
-  <a href="fusio-critica.md">← FUSIO CRITICA</a> &nbsp;·&nbsp;
+  <a href="deletor.md">← DELETOR</a> &nbsp;·&nbsp;
   <a href="../atlas.md">All identities</a> &nbsp;·&nbsp;
-  <a href="putredo.md">PUTREDO →</a>
+  <a href="obscurans.md">OBSCURANS →</a>
 </p>
