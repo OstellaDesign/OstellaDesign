@@ -8,18 +8,14 @@ I’m Nicholas, a graphic designer. I build open-source Windows tools with AI as
 
 <table>
   <tr>
-    <td align="center" valign="top" width="33%">
-      <a href="https://github.com/OstellaDesign/vitreous"><img src="https://raw.githubusercontent.com/OstellaDesign/vitreous/main/docs/vitreous-compare.png" width="100%" alt="Two geometric prints side by side in Vitreous"><br><strong>Vitreous</strong></a><br>
-      <sub>File viewer</sub>
-    </td>
-    <td align="center" valign="top" width="34%">
-      <a href="https://github.com/OstellaDesign/lamina"><img src="https://raw.githubusercontent.com/OstellaDesign/lamina/main/docs/studio.png" width="100%" alt="A divider comparing two fonts in the word Affinity"><br><strong>Lamina</strong></a><br>
-      <sub>Font comparison</sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://github.com/OstellaDesign/numinosum"><img src="https://raw.githubusercontent.com/OstellaDesign/numinosum/main/docs/images/numinosum-cosmopoiesis.png" width="100%" alt="A colorful 3D attractor in Numinosum"><br><strong>Numinosum</strong></a><br>
-      <sub>3D attractors</sub>
-    </td>
+    <td width="33.33%" align="center"><a href="https://github.com/OstellaDesign/vitreous"><img src="https://raw.githubusercontent.com/OstellaDesign/vitreous/main/docs/vitreous-compare.png" width="100%" alt="Two geometric prints side by side in Vitreous"></a></td>
+    <td width="33.33%" align="center"><a href="https://github.com/OstellaDesign/lamina"><img src="https://raw.githubusercontent.com/OstellaDesign/lamina/main/docs/studio.png" width="100%" alt="A divider comparing two fonts in the word Affinity"></a></td>
+    <td width="33.33%" align="center"><a href="https://github.com/OstellaDesign/numinosum"><img src="https://raw.githubusercontent.com/OstellaDesign/numinosum/main/docs/images/numinosum-cosmopoiesis.png" width="100%" alt="A colorful 3D attractor in Numinosum"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="https://github.com/OstellaDesign/vitreous"><strong>Vitreous</strong></a><br><sub>File viewer</sub></td>
+    <td align="center" valign="top"><a href="https://github.com/OstellaDesign/lamina"><strong>Lamina</strong></a><br><sub>Font proofs</sub></td>
+    <td align="center" valign="top"><a href="https://github.com/OstellaDesign/numinosum"><strong>Numinosum</strong></a><br><sub>3D attractors</sub></td>
   </tr>
 </table>
 
