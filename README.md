@@ -1,8 +1,27 @@
 # Ostella Design
 
-I’m Nicholas, a graphic designer. I started vibe coding Windows tools for my own design work with AI assistance. That hobby grew into experiments with type, color, generative art, and mathematics. I share the source here.
+I’m Nicholas, a graphic designer. I build open-source Windows tools with AI assistance. Some help me choose type or pull colors from a photo. Others let me explore generative art and mathematics.
 
 [Design and software portfolio](https://ostella.design)
+
+## Featured apps
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/OstellaDesign/vitreous"><img src="https://raw.githubusercontent.com/OstellaDesign/vitreous/main/docs/vitreous-compare.png" width="100%" alt="Two geometric prints side by side in Vitreous"><br><strong>Vitreous</strong></a><br>
+      <sub>File viewer</sub>
+    </td>
+    <td align="center" valign="top" width="34%">
+      <a href="https://github.com/OstellaDesign/lamina"><img src="https://raw.githubusercontent.com/OstellaDesign/lamina/main/docs/studio.png" width="100%" alt="A divider comparing two fonts in the word Affinity"><br><strong>Lamina</strong></a><br>
+      <sub>Font comparison</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/OstellaDesign/numinosum"><img src="https://raw.githubusercontent.com/OstellaDesign/numinosum/main/docs/images/numinosum-cosmopoiesis.png" width="100%" alt="A colorful 3D attractor in Numinosum"><br><strong>Numinosum</strong></a><br>
+      <sub>3D attractors</sub>
+    </td>
+  </tr>
+</table>
 
 ## ARMISTICE
 
