@@ -23,7 +23,7 @@ I’m Nicholas, a graphic designer. I build open-source Windows tools with AI as
 
 ARMISTICE brings these projects together. I call the C++ studios **FERRUM** and the Rust studios **FERRUGO**.
 
-## Gradus identities
+## All apps & Gradus identities
 
 Each Gradus identity has a Latin name, a flower, and a two-color gradient. These nine apps use nine of the 62 identities in Gradus Alchymiae. Open a flower or its Latin name to watch it bloom.
 

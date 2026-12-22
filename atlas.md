@@ -2,7 +2,7 @@
 
 The 62 identities of ARMISTICE, arranged by the primary color into Titanis, Nuntius, and Olympus. Each row pairs the native flower mark with its original two-color gradient.
 
-[Published apps](README.md#gradus-identities) · [Titanis](#titanis) · [Nuntius](#nuntius) · [Olympus](#olympus)
+[Published apps](README.md#all-apps--gradus-identities) · [Titanis](#titanis) · [Nuntius](#nuntius) · [Olympus](#olympus)
 
 The strip runs from the first hex color to the second. Native marks use contrast adjustments so dark identities remain visible. Each identity has its own gradient.
 
